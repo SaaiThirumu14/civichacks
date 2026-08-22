@@ -1,0 +1,14 @@
+[
+  { "code": "hi", "name": "Hindi" },
+  { "code": "en", "name": "English" },
+  { "code": "bn", "name": "Bengali" },
+  { "code": "te", "name": "Telugu" },
+  { "code": "mr", "name": "Marathi" },
+  { "code": "ta", "name": "Tamil" },
+  { "code": "ur", "name": "Urdu" },
+  { "code": "gu", "name": "Gujarati" },
+  { "code": "kn", "name": "Kannada" },
+  { "code": "or", "name": "Odia" },
+  { "code": "ml", "name": "Malayalam" },
+  { "code": "pa", "name": "Punjabi" }
+]
