@@ -21,8 +21,8 @@ export default function CitizenRequest() {
   useEffect(() => {
     // Fetch static data
     Promise.all([
-      fetch('http://localhost:8000/api/locations/states-districts').then(res => res.json()),
-      fetch('http://localhost:8000/api/locations/languages').then(res => res.json())
+      fetch(`${import.meta.env.VITE_API_URL}/api/locations/states-districts`).then(res => res.json()),
+      fetch(`${import.meta.env.VITE_API_URL}/api/locations/languages`).then(res => res.json())
     ]).then(([states, languages]) => {
       setStatesData(states);
       setLanguagesData(languages);
