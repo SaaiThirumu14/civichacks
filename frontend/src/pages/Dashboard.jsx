@@ -65,7 +65,7 @@ export default function Dashboard() {
   const fetchRecommendation = async (state, district) => {
     try {
       const token = localStorage.getItem('adminToken');
-      const response = await fetch(`http://localhost:8000/api/analytics/recommendations/${encodeURIComponent(state)}/${encodeURIComponent(district)}`, {
+      const response = await fetch(`${apiUrl}/api/analytics/recommendations/${encodeURIComponent(state)}/${encodeURIComponent(district)}`, {
         headers: { 'Authorization': `Bearer ${token}` }
       });
       const data = await response.json();
@@ -81,7 +81,7 @@ export default function Dashboard() {
     setAssistantLoading(true);
     try {
       const token = localStorage.getItem('adminToken');
-      const response = await fetch(`http://localhost:8000/api/analytics/assistant`, {
+      const response = await fetch(`${import.meta.env.VITE_API_URL}/api/analytics/assistant`, {
         method: 'POST',
         headers: { 
           'Authorization': `Bearer ${token}`,

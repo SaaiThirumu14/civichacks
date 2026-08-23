@@ -11,7 +11,7 @@ export default function TrackRequest() {
   const [publicStats, setPublicStats] = useState(null);
 
   useEffect(() => {
-    fetch('http://localhost:8000/api/analytics/public-stats')
+    fetch(`${import.meta.env.VITE_API_URL}/api/analytics/public-stats`)
       .then(res => res.json())
       .then(data => setPublicStats(data))
       .catch(console.error);
@@ -24,7 +24,7 @@ export default function TrackRequest() {
     setSearched(true);
     
     try {
-      const response = await fetch(`http://localhost:8000/api/requests/phone/${phone}`);
+      const response = await fetch(`${import.meta.env.VITE_API_URL}/api/requests/phone/${phone}`);
       if (!response.ok) throw new Error('Failed to fetch tracking data');
       const data = await response.json();
       setComplaints(data);
